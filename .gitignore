@@ -1,0 +1,10 @@
+venv/
+src/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.qodo
+assembleias.csv
+filiados.csv
+participation_frequency.py
+resultado.ipynb
